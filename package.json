@@ -1,6 +1,6 @@
 {
   "name": "@maxminddatabase/geolite2",
-  "version": "1.0.403",
+  "version": "1.0.404",
   "description": "MaxMind Database GeoLite2",
   "type": "module",
   "exports": {
